@@ -12,8 +12,6 @@ _* Will be updated from time to time_
 
 ***
 # Functions
-### Get Repositories
-1. Search & Count repo: https://github.com/zhamri/STIW3054-RT-Programming/issues/12
 
 ### Download/ Clone
 1. Cloning with JGit: https://stackoverflow.com/a/30893058
