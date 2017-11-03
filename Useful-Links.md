@@ -1,6 +1,6 @@
 _* Will be updated from time to time_
 # Overall
-## API
+## Library
 + JavaDoc for GitHub API: http://github-api.kohsuke.org/apidocs/index.html
 
 ## Interface
